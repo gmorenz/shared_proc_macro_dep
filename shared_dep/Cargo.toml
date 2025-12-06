@@ -1,0 +1,10 @@
+[package]
+name = "shared_dep"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# Remove this line and everything works except the counter == 1
+crate-type = ["dylib"]
+
+[dependencies]

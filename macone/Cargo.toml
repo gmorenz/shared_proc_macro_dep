@@ -1,0 +1,10 @@
+[package]
+name = "macone"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["proc-macro"]
+
+[dependencies]
+shared_dep = { path = "../shared_dep" }
